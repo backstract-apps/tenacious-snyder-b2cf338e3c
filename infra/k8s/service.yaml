@@ -1,0 +1,12 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: tenacious-snyder-b2cf338e3c-srv
+spec:
+  selector:
+    app: tenacious-snyder-b2cf338e3c
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 7070
+  type: ClusterIP
